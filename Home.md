@@ -2,6 +2,8 @@
 
 ### We make UML Fun!
 
+![](https://i.imgur.com/8OQ2dVG.png)
+
 ### Who are we?
 
 _Tim Jonasson, Pontus Laestadius, Rashad Kamsheh, Sebastian Fransson, Kosara Golemshinska and Isabelle Törnqvist._
