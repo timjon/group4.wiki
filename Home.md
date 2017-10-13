@@ -1,0 +1,11 @@
+Welcome to the FUML wiki!
+
+We make UML Fun!
+
+Who are we?
+
+Tim Jonasson, Pontus Laestadius, Rashad Kamsheh, Sebastian Fransson, Kosara Golemshinska and Isabelle Törnqvist.
+
+What is FUML exactly?
+
+FUML is a fun and interactive way to animate UML diagrams (SSDs only for now). The nodes are represented by castles and the messages by dragons. 
