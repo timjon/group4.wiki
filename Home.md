@@ -1,4 +1,4 @@
-**# Welcome to the FUML wiki!**
+## **# Welcome to the FUML wiki!**
 
 ### We make UML Fun!
 
