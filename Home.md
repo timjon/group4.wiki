@@ -1,6 +1,6 @@
 **# Welcome to the FUML wiki!**
 
-## We make UML Fun!
+### We make UML Fun!
 
 ### Who are we?
 
